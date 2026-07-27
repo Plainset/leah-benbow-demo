@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Concept — Leah Benbow, Personal Trainer</title>
+<style>
+:root{--bg:#FAFAF9;--black:#111112;--grey:#6B6B70;--blue:#2F5BFF;--line:#E3E3E1;--pad:clamp(20px,5vw,74px)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--black);font:400 16px/1.6 -apple-system,"SF Pro Text","Helvetica Neue",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.concept{background:var(--black);color:#fff;font-size:12px;padding:9px var(--pad);text-align:center}.concept b{color:#8FA8FF}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px var(--pad);border-bottom:1px solid var(--line)}
+.brand{font-size:15.5px;font-weight:600;letter-spacing:-.01em}
+.navlinks{display:flex;gap:30px;font-size:13.5px;color:var(--grey)}
+.navlinks a{text-decoration:none}.navlinks a:hover{color:var(--blue)}
+@media(max-width:900px){.navlinks{display:none}}
+.btn{display:inline-block;background:var(--black);color:#fff;text-decoration:none;font-weight:500;font-size:14.5px;padding:13px 25px;transition:.18s}
+.btn:hover{background:var(--blue)}
+.btn.out{background:transparent;color:var(--black);box-shadow:inset 0 0 0 1px var(--line)}.btn.out:hover{box-shadow:inset 0 0 0 1px var(--black);background:transparent}
+.btn.blue{background:var(--blue)}.btn.blue:hover{background:var(--black)}
+
+.hero{padding:clamp(52px,9vw,132px) var(--pad) clamp(40px,6vw,80px);max-width:1060px}
+.meta{display:flex;gap:26px;flex-wrap:wrap;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--grey);margin-bottom:38px}
+.meta b{color:var(--blue);font-weight:500}
+h1{font-size:clamp(40px,6.4vw,80px);line-height:1.02;letter-spacing:-.045em;font-weight:600;max-width:15ch}
+h1 em{font-style:normal;color:var(--blue)}
+.sub{font-size:clamp(17px,1.8vw,20px);color:var(--grey);max-width:46ch;margin-top:28px}
+.acts{display:flex;gap:12px;margin-top:36px;flex-wrap:wrap}
+
+.imgrow{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:var(--line);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+@media(max-width:820px){.imgrow{grid-template-columns:1fr}}
+.slot{position:relative;background:var(--black);display:grid;place-items:center;overflow:hidden}
+.slot::after{content:"";position:absolute;inset:0;opacity:.5;background:linear-gradient(140deg,rgba(47,91,255,.34),transparent 60%)}
+.slot .tag{position:relative;z-index:2;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:#fff;border:1px dashed rgba(255,255,255,.45);padding:10px 16px;text-align:center}
+.sq{aspect-ratio:1/1}.wide{aspect-ratio:16/9}.tall{aspect-ratio:3/4}
+
+section{padding:clamp(56px,8vw,112px) var(--pad)}
+.num{font-size:12px;letter-spacing:.16em;color:var(--blue);margin-bottom:18px}
+h2{font-size:clamp(29px,4.2vw,50px);line-height:1.1;letter-spacing:-.035em;font-weight:600;max-width:18ch}
+.lede{font-size:clamp(16.5px,1.7vw,19px);color:var(--grey);max-width:56ch;margin-top:20px}
+
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:52px}
+@media(max-width:940px){.grid4{grid-template-columns:1fr 1fr}}@media(max-width:600px){.grid4{grid-template-columns:1fr}}
+.g{background:var(--bg);padding:30px 26px;min-height:190px;display:flex;flex-direction:column;justify-content:space-between;transition:.18s}
+.g:hover{background:#fff}
+.g .k{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--blue)}
+.g h3{font-size:19px;font-weight:600;letter-spacing:-.02em;margin-top:26px;margin-bottom:8px}
+.g p{font-size:14.5px;color:var(--grey)}
+
+.week{margin-top:50px;border-top:1px solid var(--line)}
+.wk{display:grid;grid-template-columns:110px 1fr;gap:32px;padding:26px 0;border-bottom:1px solid var(--line);align-items:baseline}
+@media(max-width:700px){.wk{grid-template-columns:1fr;gap:8px}}
+.wk .w{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--blue)}
+.wk h4{font-size:19.5px;font-weight:600;letter-spacing:-.02em;margin-bottom:7px}
+.wk p{font-size:15.5px;color:var(--grey);max-width:56ch}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,72px);align-items:center}
+@media(max-width:940px){.split{grid-template-columns:1fr}}
+.list{margin-top:26px}
+.li{display:flex;gap:15px;padding:14px 0;border-bottom:1px solid var(--line);font-size:16px;align-items:baseline}
+.li::before{content:"↳";color:var(--blue)}
+
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.t{border:1px solid var(--line);padding:9px 16px;font-size:13px;color:var(--grey)}
+.t.on{background:var(--black);border-color:var(--black);color:#fff}
+
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:46px}
+@media(max-width:900px){.quotes{grid-template-columns:1fr}}
+.quote{background:var(--bg);padding:30px 26px}
+.quote p{font-size:16px;color:#A9A9AD}
+.quote .who{margin-top:16px;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#BCBCC0}
+
+.book{background:var(--black);color:#fff;padding:clamp(48px,8vw,116px) var(--pad)}
+.book h2{color:#fff;max-width:16ch}.book .lede{color:rgba(255,255,255,.66)}.book .num{color:#8FA8FF}
+.bookgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,72px);align-items:end}
+@media(max-width:940px){.bookgrid{grid-template-columns:1fr}}
+.crow{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.15);font-size:15px}
+.crow span:first-child{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;opacity:.5;padding-top:3px}
+.crow a{text-decoration:none;color:#8FA8FF}
+footer{padding:34px var(--pad) 52px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:var(--grey)}
+.disclaimer{background:#F0F0EE;padding:22px var(--pad);font-size:12.5px;line-height:1.6;color:var(--grey)}
+</style></head><body>
+
+<div class="concept">Unofficial design concept — <b>not commissioned, approved, or operated by Leah Benbow</b></div>
+
+<nav><div class="brand">Leah Benbow — Personal Trainer</div>
+<div class="navlinks"><a href="#structure">Structure</a><a href="#week">Week one</a><a href="#help">What I help with</a><a href="#book">Enquire</a></div>
+<a class="btn out" href="#book">Enquire</a></nav>
+
+<header class="hero">
+<div class="meta"><span>Uxbridge</span><span>PureGym</span><span><b>Level 3 Personal Trainer</b></span></div>
+<h1>Most people don't lack motivation. <em>They lack structure.</em></h1>
+<p class="sub">One-to-one coaching in Uxbridge built on habits and a plan you can actually follow — not on how motivated you happen to feel on a Tuesday.</p>
+<div class="acts"><a class="btn" href="#book">Arrange a first session</a><a class="btn out" href="#structure">See the structure</a></div>
+</header>
+
+<div class="imgrow">
+<div class="slot sq"><div class="tag">Photo 01</div></div>
+<div class="slot sq"><div class="tag">Photo 02</div></div>
+<div class="slot sq"><div class="tag">Photo 03</div></div>
+</div>
+
+<section id="structure"><div class="num">01 — The approach</div>
+<h2>Four things I give every client.</h2>
+<p class="lede">Nothing here is complicated. It's just consistently applied, which turns out to be the difficult bit.</p>
+<div class="grid4">
+<div class="g"><div class="k">Structure</div><div><h3>A plan, written down</h3><p>You always know what you're doing that session and why it follows the last one.</p></div></div>
+<div class="g"><div class="k">Support</div><div><h3>Someone in your corner</h3><p>Check-ins between sessions. Accountability that doesn't feel like being told off.</p></div></div>
+<div class="g"><div class="k">Habits</div><div><h3>Small changes that hold</h3><p>Built one at a time, so they survive a bad week rather than collapsing with it.</p></div></div>
+<div class="g"><div class="k">Approach</div><div><h3>Genuinely approachable</h3><p>No jargon, no intimidation. You should feel capable in the gym, not judged in it.</p></div></div>
+</div></section>
+
+<section id="week" style="padding-top:0"><div class="num">02 — Getting started</div>
+<h2>What the first four weeks look like.</h2>
+<div class="week">
+<div class="wk"><div class="w">Week 01</div><div><h4>Learn the movements</h4><p>Technique before load. We cover the handful of exercises everything else is built from, until they feel automatic.</p></div></div>
+<div class="wk"><div class="w">Week 02</div><div><h4>Set the routine</h4><p>Fixed days, fixed times. Deciding when to train is what people fail at, so we take the decision away.</p></div></div>
+<div class="wk"><div class="w">Week 03</div><div><h4>Add the food side</h4><p>One or two nutrition changes — not a diet. Enough to matter, few enough to stick.</p></div></div>
+<div class="wk"><div class="w">Week 04</div><div><h4>Review and progress</h4><p>What worked, what didn't, what changes. This is where the plan stops being generic and starts being yours.</p></div></div>
+</div></section>
+
+<section id="help"><div class="split">
+<div><div class="num">03 — What I help with</div>
+<h2>Confidence first, results second. In that order.</h2>
+<p class="lede">Feeling capable in the gym is what keeps people coming back long enough for anything else to happen. Everything below follows from it.</p>
+<div class="list">
+<div class="li">Body confidence — feeling comfortable in the room</div>
+<div class="li">Strength &amp; conditioning — getting genuinely stronger</div>
+<div class="li">Muscle tone &amp; development</div>
+<div class="li">Weight loss, sustainably</div>
+<div class="li">Nutritional guidance that fits real life</div>
+<div class="li">Persistent motivation — the accountability part</div>
+</div>
+<div class="tags"><span class="t on">Level 3 Personal Trainer</span><span class="t">Level 2 Gym Instructor</span></div>
+</div>
+<div class="slot tall"><div class="tag">Portrait — your photo</div></div>
+</div></section>
+
+<section style="padding-top:0"><div class="num">04 — Clients</div>
+<h2>Three quotes and this is finished.</h2>
+<div class="quotes">
+<div class="quote"><p>"A client's own sentence about what changed for them."</p><div class="who">First name, Uxbridge</div></div>
+<div class="quote"><p>"Written quotes only — no client photographs unless they've explicitly agreed."</p><div class="who">First name, Hillingdon</div></div>
+<div class="quote"><p>"Ask three people you've trained longest."</p><div class="who">First name, Cowley</div></div>
+</div></section>
+
+<div class="book" id="book"><div class="bookgrid">
+<div><div class="num">05 — Enquire</div>
+<h2>Start with a conversation, not a commitment.</h2>
+<p class="lede">Tell me what you want and what's got in the way before. If a different approach would suit you better, I'll say so.</p>
+<div class="acts"><a class="btn blue" href="tel:+447548489387">Call or text</a><a class="btn out" style="box-shadow:inset 0 0 0 1px rgba(255,255,255,.3);color:#fff" href="mailto:leahbenbow131@hotmail.com">Email</a></div></div>
+<div>
+<div class="crow"><span>Phone</span><a href="tel:+447548489387">+44 7548 489387</a></div>
+<div class="crow"><span>Email</span><a href="mailto:leahbenbow131@hotmail.com">leahbenbow131@hotmail.com</a></div>
+<div class="crow"><span>Based at</span><span>PureGym Uxbridge</span></div>
+<div class="crow"><span>Covers</span><span>Uxbridge · Hillingdon · Cowley</span></div>
+</div></div></div>
+
+<footer><div><b>Leah Benbow</b> — Personal Trainer, Uxbridge</div><div>Unofficial design concept · not a live website</div></footer>
+<div class="disclaimer"><b>About this page.</b> A speculative design concept produced without instruction from Leah Benbow; not commissioned, approved, or operated by her. Marked <code>noindex,nofollow,noarchive</code>; no forms, no data collection. Text is drawn from her publicly listed PureGym trainer profile and rewritten. All image positions are empty placeholders — no photograph has been copied. Testimonials are blank placeholders, not real quotes. Removed immediately on request.</div>
+</body></html>
